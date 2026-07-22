@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudioFlow AI — The premium, intelligent, all-in-one business management platform designed specifically for interior design studios and firms.">
+  <title>StudioFlow AI | Premium Interior Business Management Platform</title>
+
+  <!-- Google Fonts (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#" class="navbar__logo" aria-label="StudioFlow AI Home">
+        <div class="navbar__logo-icon" aria-hidden="true">
+          <!-- House / Blueprint icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <span class="navbar__logo-text">Studio<span class="navbar__logo-accent">Flow</span></span>
+      </a>
+
+      <div class="navbar__links" id="nav-links" role="menubar">
+        <a href="#features" class="navbar__link" role="menuitem">Features</a>
+        <a href="#workflow" class="navbar__link" role="menuitem">How It Works</a>
+        <a href="#benefits" class="navbar__link" role="menuitem">Why Choose Us</a>
+      </div>
+
+      <div class="navbar__actions">
+        <a href="#demo-modal" class="navbar__cta-ghost" id="nav-book-demo">Book Demo</a>
+        <a href="#get-started" class="navbar__cta-primary" id="nav-get-started">Get Started</a>
+      </div>
+
+      <button class="navbar__menu-btn" id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__text">
+          <div class="hero__badge">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            AI-powered interior workspace
+          </div>
+
+          <h1 class="hero__title">
+            Manage Your<br>
+            Interior Business<br>
+            <span class="hero__title-accent">in One Place</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Streamline leads, projects, quotations, vendors, payments, and client communication with one smart, elegant platform built specifically for designers.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#get-started" class="btn btn--primary" id="hero-cta-get">Get Started</a>
+            <a href="#workflow" class="btn btn--secondary" id="hero-cta-explore">Explore Workflow</a>
+          </div>
+
+          <div class="hero__social-proof">
+            <div class="hero__social-text">Trusted by 500+ design studios</div>
+            <div class="hero__social-logos">
+              <span class="hero__social-logo">STUDIO_ARC</span>
+              <span class="hero__social-logo">VIVID_DECOR</span>
+              <span class="hero__social-logo">PLINTH_CRAFT</span>
+              <span class="hero__social-logo">AURA_SPACES</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard CSS Mockup -->
+        <div class="hero__image-wrapper reveal reveal-delay-2">
+          <!-- Floating notification 1 -->
+          <div class="dashboard-float dashboard-float--client">
+            <div class="dashboard-float__avatar" aria-hidden="true">EM</div>
+            <div class="dashboard-float__text">
+              <div class="dashboard-float__title">Design Approved</div>
+              <div class="dashboard-float__subtitle">Moodboard v2 by Emma</div>
+            </div>
+          </div>
+
+          <!-- Floating notification 2 -->
+          <div class="dashboard-float dashboard-float--notification">
+            <div class="dashboard-float__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <rect x="2" y="4" width="20" height="16" rx="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 2v2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="dashboard-float__text">
+              <div class="dashboard-float__title">New Lead Assigned</div>
+              <div class="dashboard-float__subtitle">Penthouse project enquiry</div>
+            </div>
+          </div>
+
+          <div class="dashboard-mockup">
+            <!-- Browser top bar -->
+            <div class="dashboard__browser-bar">
+              <div class="dashboard__browser-dots" aria-hidden="true">
+                <div class="dashboard__browser-dot dashboard__browser-dot--red"></div>
+                <div class="dashboard__browser-dot dashboard__browser-dot--yellow"></div>
+                <div class="dashboard__browser-dot dashboard__browser-dot--green"></div>
+              </div>
+              <div class="dashboard__browser-address" aria-hidden="true">studioflow.ai/workspace/projects</div>
+            </div>
+
+            <!-- Dashboard inner layout -->
+            <div class="dashboard__layout">
+              <!-- Sidebar -->
+              <aside class="dashboard__sidebar" aria-label="Mock Workspace Navigation">
+                <div class="dashboard__sidebar-item dashboard__sidebar-item--active" aria-hidden="true" title="Projects">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="9" rx="1"/>
+                    <rect x="14" y="3" width="7" height="5" rx="1"/>
+                    <rect x="14" y="12" width="7" height="9" rx="1"/>
+                    <rect x="3" y="16" width="7" height="5" rx="1"/>
+                  </svg>
+                </div>
+                <div class="dashboard__sidebar-item" aria-hidden="true" title="Leads">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </svg>
+                </div>
+                <div class="dashboard__sidebar-item" aria-hidden="true" title="Quotes">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="1" x2="12" y2="23"/>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                  </svg>
+                </div>
+                <div class="dashboard__sidebar-item" aria-hidden="true" title="Settings">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg>
+                </div>
+              </aside>
+
+              <!-- Main Content Pane -->
+              <main class="dashboard__main">
+                <div class="dashboard__header">
+                  <h2 class="dashboard__title">Workspace Overview</h2>
+                  <div class="dashboard__status-badge">
+                    <span class="dashboard__status-dot" aria-hidden="true"></span>
+                    Live Syncing
+                  </div>
+                </div>
+
+                <!-- Stats Cards Row -->
+                <div class="dashboard__stats-row">
+                  <div class="dashboard__stat-card">
+                    <div class="dashboard__stat-label">Active Leads</div>
+                    <div class="dashboard__stat-value">28</div>
+                  </div>
+                  <div class="dashboard__stat-card">
+                    <div class="dashboard__stat-label">This Month</div>
+                    <div class="dashboard__stat-value" style="color: var(--color-blue);">$48,200</div>
+                  </div>
+                  <div class="dashboard__stat-card">
+                    <div class="dashboard__stat-label">In Progress</div>
+                    <div class="dashboard__stat-value">12</div>
+                  </div>
+                </div>
+
+                <!-- Active Project Timeline Widget -->
+                <div class="dashboard__pipeline">
+                  <div class="dashboard__widget-title">
+                    Active Project: Oakwood Penthouse
+                    <a href="#features" class="dashboard__widget-link">View Board &rarr;</a>
+                  </div>
+                  <div class="dashboard__pipeline-steps" aria-label="Project Design Progress Steps">
+                    <div class="dashboard__pipeline-step dashboard__pipeline-step--done">
+                      <span class="dashboard__step-num">Step 01</span>
+                      <span class="dashboard__step-label">Concept</span>
+                    </div>
+                    <div class="dashboard__pipeline-step dashboard__pipeline-step--active">
+                      <span class="dashboard__step-num">Step 02</span>
+                      <span class="dashboard__step-label">Quotation</span>
+                    </div>
+                    <div class="dashboard__pipeline-step">
+                      <span class="dashboard__step-num">Step 03</span>
+                      <span class="dashboard__step-label">Execution</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- AI Workspace Notification -->
+                <div class="dashboard__ai-widget">
+                  <div class="dashboard__ai-info">
+                    <div class="dashboard__ai-icon" aria-hidden="true">
+                      <!-- Sparkles Icon -->
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.3-6.3-.7.7M6.7 17.3l-.7.7m12.6 0-.7-.7M6.7 6.7l-.7.7N12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4Z"/>
+                      </svg>
+                    </div>
+                    <div class="dashboard__ai-text">
+                      <div class="dashboard__ai-title">AI Quotation Engine</div>
+                      <div class="dashboard__ai-desc">Suggested living room spec: Premium Maple Veneer</div>
+                    </div>
+                  </div>
+                </div>
+              </main>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KEY FEATURES ========== -->
+  <section class="features section-padding" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-head__label">Core Platform</span>
+        <h2 class="section-head__title">Tailored for Interior Business Workflows</h2>
+        <p class="section-head__desc">Say goodbye to scattered email chains, sheets, and lost documents. StudioFlow AI coordinates your operational workflow in a centralized platform.</p>
+      </div>
+
+      <div class="features__grid">
+        <!-- Card 1: Lead Management -->
+        <div class="feature-card reveal">
+          <div class="feature-card__header">
+            <div class="feature-card__icon-box feature-card__icon-box--blue" aria-hidden="true">
+              <!-- Users Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Lead Management</h3>
+            <p class="feature-card__desc">Capture design inquiries, log site parameters, and schedule consultations. Assign pipelines to designers and manage visual moodboard references.</p>
+          </div>
+          <!-- Mock Pipeline Visual -->
+          <div class="feature-card__visual" aria-hidden="true">
+            <div class="mock-crm">
+              <div class="mock-crm__row">
+                <span class="mock-crm__name">Sarah's Penthouse</span>
+                <span class="mock-crm__badge mock-crm__badge--new">New Enquiry</span>
+              </div>
+              <div class="mock-crm__row">
+                <span class="mock-crm__name">Metro Loft Studio</span>
+                <span class="mock-crm__badge mock-crm__badge--meeting">Consultation</span>
+              </div>
+              <div class="mock-crm__row">
+                <span class="mock-crm__name">Westside Villa</span>
+                <span class="mock-crm__badge mock-crm__badge--contract">Contract Issued</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Project Tracking -->
+        <div class="feature-card reveal">
+          <div class="feature-card__header">
+            <div class="feature-card__icon-box feature-card__icon-box--indigo" aria-hidden="true">
+              <!-- Timeline/Gantt Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Project Tracking</h3>
+            <p class="feature-card__desc">Coordinate schedules with interactive milestone tracking. Oversee material selection, drafting approvals, and procurement schedules easily.</p>
+          </div>
+          <!-- Mock Gantt Progress Visual -->
+          <div class="feature-card__visual" aria-hidden="true">
+            <div class="mock-gantt">
+              <div class="mock-gantt__bar-container">
+                <span class="mock-gantt__label">Concept Renders</span>
+                <div class="mock-gantt__track">
+                  <div class="mock-gantt__fill mock-gantt__fill--blue"></div>
+                </div>
+                <span>85%</span>
+              </div>
+              <div class="mock-gantt__bar-container">
+                <span class="mock-gantt__label">Wood Sourcing</span>
+                <div class="mock-gantt__track">
+                  <div class="mock-gantt__fill mock-gantt__fill--indigo"></div>
+                </div>
+                <span>50%</span>
+              </div>
+              <div class="mock-gantt__bar-container">
+                <span class="mock-gantt__label">Site Fit-out</span>
+                <div class="mock-gantt__track">
+                  <div class="mock-gantt__fill mock-gantt__fill--purple"></div>
+                </div>
+                <span>20%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: AI Quotation (INTERACTIVE WIDGET) -->
+        <div class="feature-card reveal">
+          <div class="feature-card__header">
+            <div class="feature-card__icon-box feature-card__icon-box--purple" aria-hidden="true">
+              <!-- Dollar brain/calculator icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                <line x1="9" y1="22" x2="9" y2="16"/>
+                <line x1="15" y1="22" x2="15" y2="16"/>
+                <line x1="9" y1="16" x2="15" y2="16"/>
+                <line x1="9" y1="12" x2="15" y2="12"/>
+                <path d="M12 6H9m3-2v4"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">AI Quotation</h3>
+            <p class="feature-card__desc">Generate line-item estimates in seconds. Adjust design scope and room size live below to see our quotation modeling in action.</p>
+          </div>
+          <!-- Interactive Widget UI -->
+          <div class="feature-card__visual">
+            <div class="interactive-quote" role="region" aria-label="Interactive Quotation Calculator Demo">
+              <div class="interactive-quote__options">
+                <button class="interactive-quote__btn interactive-quote__btn--active" data-factor="15" id="quote-room-living">Living Room</button>
+                <button class="interactive-quote__btn" data-factor="22" id="quote-room-kitchen">Premium Kitchen</button>
+                <button class="interactive-quote__btn" data-factor="35" id="quote-room-house">Whole Apartment</button>
+              </div>
+
+              <div class="interactive-quote__slider-container">
+                <div class="interactive-quote__slider-label">
+                  <span>Target Area:</span>
+                  <span><strong id="slider-val">1200</strong> sq. ft.</span>
+                </div>
+                <input type="range" class="interactive-quote__slider" id="area-slider" min="300" max="5000" value="1200" step="100" aria-label="Target area in square feet">
+              </div>
+
+              <div class="interactive-quote__result">
+                <div class="interactive-quote__result-label">Est. Price Range (AI Mode)</div>
+                <div class="interactive-quote__result-price" id="quote-result-price">$18,000</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Client Portal -->
+        <div class="feature-card reveal">
+          <div class="feature-card__header">
+            <div class="feature-card__icon-box feature-card__icon-box--green" aria-hidden="true">
+              <!-- Message Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Client Portal</h3>
+            <p class="feature-card__desc">Give clients a transparent portal to view timelines, sign off moodboards, approve rendering files, and track payments without manual reporting.</p>
+          </div>
+          <!-- Mock Client Chat/Approval Visual -->
+          <div class="feature-card__visual" aria-hidden="true">
+            <div class="mock-chat">
+              <div class="mock-chat__msg">
+                <div class="mock-chat__avatar mock-chat__avatar--designer">SF</div>
+                <div class="mock-chat__bubble">
+                  Here is the layout draft for your bedroom.
+                  <div class="mock-chat__attachment">
+                    <!-- Image rendering inside portal -->
+                    <div class="mock-chat__img-placeholder" style="background-image: url('assets/bedroom-render.png'); height: 120px; background-size: cover; background-position: center; border-radius: 6px; display: flex; align-items: flex-end; padding: 6px;">
+                      <span style="background: rgba(0,0,0,0.5); color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 9px; font-weight: 500; backdrop-filter: blur(4px);">MasterBedroom_Render.png</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mock-chat__msg mock-chat__msg--right">
+                <div class="mock-chat__avatar">JD</div>
+                <div class="mock-chat__bubble mock-chat__bubble--right">
+                  Looks gorgeous! I approve.
+                </div>
+              </div>
+              <div class="mock-chat__approve-bar">
+                <div class="mock-chat__approve-btn">Approved &bull; Step Completed</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS (WORKFLOW STEPS) ========== -->
+  <section class="workflow section-padding" id="workflow">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-head__label">Lifecycle</span>
+        <h2 class="section-head__title">The Seamless Design Journey</h2>
+        <p class="section-head__desc">StudioFlow AI guides you step-by-step from structural consultation through final fit-out handover. Click on each step to explore.</p>
+      </div>
+
+      <div class="workflow__timeline-container reveal">
+        <div class="workflow__line" aria-hidden="true">
+          <div class="workflow__line-progress" id="workflow-progress"></div>
+        </div>
+
+        <div class="workflow__steps">
+          <!-- Step 1: Lead -->
+          <div class="workflow__step active" data-step="1" role="button" aria-expanded="true">
+            <div class="workflow__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <line x1="19" y1="8" x2="19" y2="14"/>
+                <line x1="22" y1="11" x2="16" y2="11"/>
+              </svg>
+            </div>
+            <span class="workflow__step-num">Step 01</span>
+            <h3 class="workflow__step-title">Lead</h3>
+            <p class="workflow__step-desc">Inbound inquiry logged automatically via website or social links.</p>
+          </div>
+
+          <!-- Step 2: Consultation -->
+          <div class="workflow__step" data-step="2" role="button" aria-expanded="false">
+            <div class="workflow__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <span class="workflow__step-num">Step 02</span>
+            <h3 class="workflow__step-title">Consultation</h3>
+            <p class="workflow__step-desc">Record site dimensions, client ideas, preferences, and requirements.</p>
+          </div>
+
+          <!-- Step 3: Design -->
+          <div class="workflow__step" data-step="3" role="button" aria-expanded="false">
+            <div class="workflow__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+              </svg>
+            </div>
+            <span class="workflow__step-num">Step 03</span>
+            <h3 class="workflow__step-title">Design</h3>
+            <p class="workflow__step-desc">Upload plans, renders, and boards; send approvals to clients.</p>
+          </div>
+
+          <!-- Step 4: Quotation -->
+          <div class="workflow__step" data-step="4" role="button" aria-expanded="false">
+            <div class="workflow__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <span class="workflow__step-num">Step 04</span>
+            <h3 class="workflow__step-title">Quotation</h3>
+            <p class="workflow__step-desc">AI constructs accurate estimations based on layout size and material spec.</p>
+          </div>
+
+          <!-- Step 5: Execution -->
+          <div class="workflow__step" data-step="5" role="button" aria-expanded="false">
+            <div class="workflow__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <span class="workflow__step-num">Step 05</span>
+            <h3 class="workflow__step-title">Execution</h3>
+            <p class="workflow__step-desc">Create vendor procurement slips and assign tasks to site supervisors.</p>
+          </div>
+
+          <!-- Step 6: Handover -->
+          <div class="workflow__step" data-step="6" role="button" aria-expanded="false">
+            <div class="workflow__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m22 2-7 20-4-9-9-4Z"/>
+                <path d="M22 2 11 13"/>
+              </svg>
+            </div>
+            <span class="workflow__step-num">Step 06</span>
+            <h3 class="workflow__step-title">Handover</h3>
+            <p class="workflow__step-desc">Log snags, obtain final sign-off, invoice remaining balances, and deliver keys.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US (BENEFITS) ========== -->
+  <section class="why-choose-us section-padding" id="benefits">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-head__label">Core Advantages</span>
+        <h2 class="section-head__title">Why Choose StudioFlow</h2>
+        <p class="section-head__desc">Discover how we help boutique designers and large interior studios accelerate design cycles and elevate profitability.</p>
+      </div>
+
+      <div class="why__grid">
+        <!-- Benefit 1: Save Time -->
+        <div class="why__card reveal">
+          <div class="why__icon-wrapper" aria-hidden="true">
+            <!-- Clock Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3 class="why__title">Save Time</h3>
+          <p class="why__desc">Eliminate manual quote writing and repetitive vendor emails. Let automated routines handle the paperwork while you focus on creative concepts.</p>
+        </div>
+
+        <!-- Benefit 2: Increase Productivity -->
+        <div class="why__card reveal reveal-delay-1">
+          <div class="why__icon-wrapper" aria-hidden="true">
+            <!-- Zap/Growth Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3 class="why__title">Increase Productivity</h3>
+          <p class="why__desc">Design, specify, and procure on a unified platform. Streamline resource scheduling and prevent cross-team overlaps easily.</p>
+        </div>
+
+        <!-- Benefit 3: Real-Time Project Tracking -->
+        <div class="why__card reveal reveal-delay-2">
+          <div class="why__icon-wrapper" aria-hidden="true">
+            <!-- Eye/Monitor Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+            </svg>
+          </div>
+          <h3 class="why__title">Real-Time Project Tracking</h3>
+          <p class="why__desc">Keep all design phases in clear view. Never lose sight of client revisions, drawing sheets, vendor lead times, or site delays.</p>
+        </div>
+
+        <!-- Benefit 4: Better Team Collaboration -->
+        <div class="why__card reveal reveal-delay-3">
+          <div class="why__icon-wrapper" aria-hidden="true">
+            <!-- Users Group Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="why__title">Better Team Collaboration</h3>
+          <p class="why__desc">Connect office-based designers, draftsmen, quantity surveyors, and onsite managers. Share task boards and chat logs instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL CTA SECTION ========== -->
+  <section class="final-cta section-padding" id="get-started">
+    <div class="container">
+      <div class="final-cta__card reveal">
+        <div class="final-cta__content">
+          <h2 class="final-cta__title">Ready to simplify your interior business?</h2>
+          <p class="final-cta__desc">Join hundreds of studios transforming their operations. Claim your free demo workspace and streamline your studio today.</p>
+          <a href="#demo-modal" class="btn btn--secondary final-cta__btn" id="cta-book-demo">Book a Free Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand-col">
+          <a href="#" class="navbar__logo" aria-label="StudioFlow AI Home">
+            <div class="navbar__logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <span class="navbar__logo-text">Studio<span class="navbar__logo-accent">Flow</span></span>
+          </a>
+          <p class="footer__brand-desc">The modern operating system for professional interior design firms and project managers.</p>
+          <div class="footer__social-links">
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Platform</h4>
+          <ul class="footer__links-list">
+            <li><a href="#features" class="footer__link">Features</a></li>
+            <li><a href="#workflow" class="footer__link">Quotation Engine</a></li>
+            <li><a href="#" class="footer__link">Client Portal</a></li>
+            <li><a href="#" class="footer__link">Pricing Plans</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Resources</h4>
+          <ul class="footer__links-list">
+            <li><a href="#" class="footer__link">Design Templates</a></li>
+            <li><a href="#" class="footer__link">Help Center</a></li>
+            <li><a href="#" class="footer__link">Sourcing Guide</a></li>
+            <li><a href="#" class="footer__link">SaaS Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Company</h4>
+          <ul class="footer__links-list">
+            <li><a href="#" class="footer__link">About Us</a></li>
+            <li><a href="#" class="footer__link">Careers</a></li>
+            <li><a href="#" class="footer__link">Contact</a></li>
+            <li><a href="#" class="footer__link">Security</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div>&copy; 2026 StudioFlow AI. All rights reserved. Built with precision.</div>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__link">Terms of Service</a>
+          <a href="#" class="footer__link">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
